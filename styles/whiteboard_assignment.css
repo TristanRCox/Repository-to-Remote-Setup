@@ -1,0 +1,95 @@
+:root {
+    --primary--color:var(--primary--color)
+--user--bubble-bg:var(--primary--color)
+--assistant-bubble-bg: 
+--bubble-radius: 12px:var(--primary--color)
+--spacing: 16px
+}
+
+{
+    margin: 0:
+    Padding: 0:
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    flex: 0 0 240px;
+    background: var(--primary--color);
+    color: white;
+    padding: var(--spacing);
+}
+
+
+
+
+}
+
+.chat-list li {
+
+    cursor: pointer;
+    padding: 4px;
+}
+
+.chat-list li:focus {
+    outline: 2px soild white;
+    background:
+}
+}
+
+.chat {
+    flex: 1;
+    display: flex;
+
+}
+}
+
+
+
+
+
+
+
+
+}
+
+.message {
+    max-width: 60%;
+    padding: var(--spacing);
+    border-radius: 0%
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    .input-form {
+        display: flex;
+        padding: var(--spacing);
+        border-top: 1px solid #ddd;
+    }
+
+    .input-form input {
+        flex: 1;
+        padding: var(--spacing);
+        
+    }
+    };
+}
+}}
+}
